@@ -1,0 +1,29 @@
+[project]
+name = "liz-x"
+version = "0.1.0"
+description = "Liz X beauty house — shop, chairs, and the studio desk."
+readme = "README.md"
+authors = [
+    { name = "Max Prosper", email = "maxprosper22@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "apscheduler>=3.11.3",
+    "asyncpg>=0.31.0",
+    "email-validator>=2.3.0",
+    "isodate>=0.7.2",
+    "pydantic-extra-types>=2.11.1",
+    "python-dotenv>=1.2.3",
+    "sanic[ext]>=25.12.1",
+    "tortoise-orm>=1.1.8",
+]
+
+[project.scripts]
+liz-x = "liz_x:create_app"
+
+[tool.uv]
+package = true
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"

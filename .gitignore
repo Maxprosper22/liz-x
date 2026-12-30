@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+
+# Local studio data (sqlite, secret). Postgres is external.
+data/
+
+fe/node_modules
+fe/.DS_Store
+fe/dist
+fe/dist-ssr
+fe/*.local
+fe/.env
+fe/.nitro
+fe/.tanstack
+fe/.wrangler
+fe/.output
+fe/.vinxi
+fe/__unconfig*
+fe/todos.json
